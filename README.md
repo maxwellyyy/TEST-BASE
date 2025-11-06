@@ -1,5 +1,5 @@
 # TEST-BASE
 
-'''
-1ST COMMIT
-'''
+git add .
+git commit -m "TEST-BASE: 1st commit"
+
